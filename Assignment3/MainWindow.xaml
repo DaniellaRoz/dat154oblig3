@@ -7,6 +7,63 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
 
+        <WrapPanel
+            Grid.Row="0">
+            <TextBlock
+                FontWeight="Bold"
+                FontSize="24">
+                Student Viewer
+            </TextBlock>
+        </WrapPanel>
+
+        <WrapPanel
+            Grid.Row="1">
+            <TextBox
+                Name="SearchTextBox"
+                Width="125"
+                Margin="5"/>
+            <Button
+                Name="SearchButton"
+                Content="Search"
+                Width="45"
+                Margin="5"/>
+
+            <ComboBox
+                Name="CoursesComboBox"
+                Width="100"
+                Margin="5"
+                SelectedValuePath="Tag"
+                SelectedValue="All">
+                <ComboBoxItem Content="All Courses" Tag="All"/>
+            </ComboBox>
+
+            <ComboBox
+                Name="GradesComboBox"
+                Width="100"
+                Margin="5"
+                SelectedValuePath="Tag"
+                SelectedValue="All">
+                <ComboBoxItem Content="All Grades" Tag="All"/>
+                <ComboBoxItem Content="A"/>
+                <ComboBoxItem Content="B"/>
+                <ComboBoxItem Content="C"/>
+                <ComboBoxItem Content="D"/>
+                <ComboBoxItem Content="F"/>
+            </ComboBox>
+
+        </WrapPanel>
+
+        <DataGrid
+            Name="StudentDataGrid"
+            Grid.Row="2"
+            AutoGenerateColumns="True">
+            
+        </DataGrid>
     </Grid>
 </Window>
