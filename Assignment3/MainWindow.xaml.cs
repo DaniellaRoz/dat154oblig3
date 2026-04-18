@@ -1,4 +1,6 @@
-﻿using System.Text;
+﻿using Microsoft.EntityFrameworkCore;
+using System.Diagnostics;
+using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -19,6 +21,9 @@ namespace Assignment3
         public MainWindow()
         {
             InitializeComponent();
+            MainFrame.Navigate(new StudentsPage());
         }
+
+        
     }
 }

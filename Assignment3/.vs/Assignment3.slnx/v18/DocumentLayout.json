@@ -3,8 +3,36 @@
   "WorkspaceRootPath": "C:\\GitHub\\dat154oblig3\\Assignment3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|c:\\github\\dat154oblig3\\assignment3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|c:\\github\\dat154oblig3\\assignment3\\addstudentpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|solutionrelative:addstudentpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|c:\\github\\dat154oblig3\\assignment3\\studentspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|solutionrelative:studentspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|c:\\github\\dat154oblig3\\assignment3\\studentspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|solutionrelative:studentspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|c:\\github\\dat154oblig3\\assignment3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|c:\\github\\dat154oblig3\\assignment3\\removestudentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|solutionrelative:removestudentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|c:\\github\\dat154oblig3\\assignment3\\addstudentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|solutionrelative:addstudentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|c:\\github\\dat154oblig3\\assignment3\\removestudentpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|solutionrelative:removestudentpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|c:\\github\\dat154oblig3\\assignment3\\studentcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{445712D3-4787-EC12-6527-C4AB6CFE05EE}|Assignment3.csproj|solutionrelative:studentcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,18 +42,107 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\GitHub\\dat154oblig3\\Assignment3\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "C:\\GitHub\\dat154oblig3\\Assignment3\\MainWindow.xaml",
-              "RelativeToolTip": "MainWindow.xaml",
+              "DocumentIndex": 2,
+              "Title": "StudentsPage.xaml",
+              "DocumentMoniker": "C:\\GitHub\\dat154oblig3\\Assignment3\\StudentsPage.xaml",
+              "RelativeDocumentMoniker": "StudentsPage.xaml",
+              "ToolTip": "C:\\GitHub\\dat154oblig3\\Assignment3\\StudentsPage.xaml",
+              "RelativeToolTip": "StudentsPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-17T12:23:44.599Z",
+              "WhenOpened": "2026-04-18T11:32:34.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\GitHub\\dat154oblig3\\Assignment3\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\GitHub\\dat154oblig3\\Assignment3\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:32:18.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RemoveStudentPage.xaml.cs",
+              "DocumentMoniker": "C:\\GitHub\\dat154oblig3\\Assignment3\\RemoveStudentPage.xaml.cs",
+              "RelativeDocumentMoniker": "RemoveStudentPage.xaml.cs",
+              "ToolTip": "C:\\GitHub\\dat154oblig3\\Assignment3\\RemoveStudentPage.xaml.cs",
+              "RelativeToolTip": "RemoveStudentPage.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:29:38.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddStudentPage.xaml.cs",
+              "DocumentMoniker": "C:\\GitHub\\dat154oblig3\\Assignment3\\AddStudentPage.xaml.cs",
+              "RelativeDocumentMoniker": "AddStudentPage.xaml.cs",
+              "ToolTip": "C:\\GitHub\\dat154oblig3\\Assignment3\\AddStudentPage.xaml.cs",
+              "RelativeToolTip": "AddStudentPage.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:23:00.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RemoveStudentPage.xaml",
+              "DocumentMoniker": "C:\\GitHub\\dat154oblig3\\Assignment3\\RemoveStudentPage.xaml",
+              "RelativeDocumentMoniker": "RemoveStudentPage.xaml",
+              "ToolTip": "C:\\GitHub\\dat154oblig3\\Assignment3\\RemoveStudentPage.xaml",
+              "RelativeToolTip": "RemoveStudentPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-18T11:19:03.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentsPage.xaml.cs",
+              "DocumentMoniker": "C:\\GitHub\\dat154oblig3\\Assignment3\\StudentsPage.xaml.cs",
+              "RelativeDocumentMoniker": "StudentsPage.xaml.cs",
+              "ToolTip": "C:\\GitHub\\dat154oblig3\\Assignment3\\StudentsPage.xaml.cs",
+              "RelativeToolTip": "StudentsPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwE0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:16:55.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentContext.cs",
+              "DocumentMoniker": "C:\\GitHub\\dat154oblig3\\Assignment3\\StudentContext.cs",
+              "RelativeDocumentMoniker": "StudentContext.cs",
+              "ToolTip": "C:\\GitHub\\dat154oblig3\\Assignment3\\StudentContext.cs",
+              "RelativeToolTip": "StudentContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAACjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:27:57.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddStudentPage.xaml",
+              "DocumentMoniker": "C:\\GitHub\\dat154oblig3\\Assignment3\\AddStudentPage.xaml",
+              "RelativeDocumentMoniker": "AddStudentPage.xaml",
+              "ToolTip": "C:\\GitHub\\dat154oblig3\\Assignment3\\AddStudentPage.xaml",
+              "RelativeToolTip": "AddStudentPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-18T11:18:48.159Z",
               "EditorCaption": ""
             }
           ]

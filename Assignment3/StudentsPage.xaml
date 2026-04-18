@@ -1,0 +1,88 @@
+﻿<Page x:Class="Assignment3.StudentsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Assignment3"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="StudentsPage">
+
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <WrapPanel
+            Grid.Row="0">
+            <TextBlock
+                FontWeight="Bold"
+                FontSize="24">
+                Duck School Student Viewer
+            </TextBlock>
+        </WrapPanel>
+
+        <WrapPanel
+            Grid.Row="1">
+            <TextBox
+                Name="SearchBox"
+                Width="125"
+                Margin="5"/>
+            <Button
+                Name="SearchButton"
+                Content="Search"
+                Width="45"
+                Margin="5"
+                Click="QuackSearch"/>
+
+
+            <ComboBox
+                Name="GradesComboBox"
+                Width="100"
+                Margin="5"
+                SelectedValuePath="Tag"
+                SelectedValue="All"
+                SelectionChanged="QuackGrade">
+                <ComboBoxItem Content="All Grades" Tag="All"/>
+                <ComboBoxItem Content="A" Tag="A"/>
+                <ComboBoxItem Content="B" Tag="B"/>
+                <ComboBoxItem Content="C" Tag="C"/>
+                <ComboBoxItem Content="D" Tag="D"/>
+                <ComboBoxItem Content="F" Tag="F"/>
+            </ComboBox>
+
+            <ComboBox
+                Name="CoursesComboBox"
+                Width="Auto"
+                Margin="5"
+                DisplayMemberPath="Coursename"
+                SelectedValuePath="Coursecode"
+                SelectionChanged="QuackCourse">
+            </ComboBox>
+
+
+            <Button
+                Name="ÄddStudent"
+                Content="Add Student"
+                Width="Auto"
+                Margin="5"
+                Click="QuackStudent"/>
+            <Button
+                Name="RemoveStudent"
+                Content="Remove Student"
+                Width="Auto"
+                Margin="5"
+                Click="HonkStudent"/>
+        </WrapPanel>
+
+        <DataGrid
+            Name="StudentDataGrid"
+            Grid.Row="2"
+            AutoGenerateColumns="True">
+
+        </DataGrid>
+    </Grid>
+</Page>
