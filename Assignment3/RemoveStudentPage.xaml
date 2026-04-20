@@ -9,9 +9,9 @@
       Title="RemoveStudentPage">
 
     <StackPanel Margin="20">
-        <TextBlock Text="Remove Student From Course" FontSize="24" FontWeight="Bold" Margin="0,0,0,20"/>
+        <TextBlock Text="Remove Duck From Course" FontSize="24" FontWeight="Bold" Margin="0,0,0,20"/>
 
-        <TextBlock Text="Student" Margin="0,5"/>
+        <TextBlock Text="Duck" Margin="0,5"/>
         <ComboBox x:Name="StudentComboBox"
                   DisplayMemberPath="Studentname"
                   SelectedValuePath="Id"

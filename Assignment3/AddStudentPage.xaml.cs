@@ -56,7 +56,7 @@ namespace Assignment3
 
                 if (exists)
                 {
-                    MessageBox.Show("This student is already registered in that course.");
+                    MessageBox.Show("This duck is already registered in that course.");
                     return;
                 }
 
@@ -70,10 +70,11 @@ namespace Assignment3
                 dx.Grades.Add(newGrade);
                 dx.SaveChanges();
 
-                MessageBox.Show("Student added to course.");
+                MessageBox.Show("Duck added to course.");
             }
             catch (Exception ex)
             {
+                // debug msgbox
                 MessageBox.Show(ex.ToString());
             }
         }

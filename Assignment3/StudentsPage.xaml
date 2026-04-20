@@ -66,13 +66,13 @@
 
             <Button
                 Name="ÄddStudent"
-                Content="Add Student"
+                Content="Add Duck"
                 Width="Auto"
                 Margin="5"
                 Click="QuackStudent"/>
             <Button
                 Name="RemoveStudent"
-                Content="Remove Student"
+                Content="Remove Duck"
                 Width="Auto"
                 Margin="5"
                 Click="HonkStudent"/>

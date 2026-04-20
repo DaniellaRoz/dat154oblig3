@@ -38,7 +38,7 @@ namespace Assignment3
             if (StudentComboBox.SelectedValue == null ||
                 CourseComboBox.SelectedValue == null)
             {
-                MessageBox.Show("Select both student and course.");
+                MessageBox.Show("Select both duck and course.");
                 return;
             }
 
@@ -50,14 +50,14 @@ namespace Assignment3
 
             if (gradeRow == null)
             {
-                MessageBox.Show("This student is not registered in that course.");
+                MessageBox.Show("This duck is not registered in that course.");
                 return;
             }
 
             dx.Grades.Remove(gradeRow);
             dx.SaveChanges();
 
-            MessageBox.Show("Student removed from course.");
+            MessageBox.Show("Duck removed from course.");
         }
 
         public void GoBack(object sender, RoutedEventArgs e)

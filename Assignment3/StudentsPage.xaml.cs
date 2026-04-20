@@ -28,6 +28,8 @@ namespace Assignment3
         public void LoadData()
         {
             StudentDataGrid.ItemsSource = dx.Students.Where(s => s.Grades.Any()).ToList();
+
+            // put courses into combo box
             CoursesComboBox.ItemsSource = dx.Courses
                 .OrderBy(c => c.Coursename)
                 .ToList();
@@ -46,7 +48,9 @@ namespace Assignment3
             }
 
             StudentDataGrid.ItemsSource = dx.Students
-                .Where(s => s.Studentname.ToLower().Contains(search))
+                .Where(s => s.Studentname
+                    .ToLower()
+                    .Contains(search))
                 .ToList();
         }
 
@@ -76,6 +80,7 @@ namespace Assignment3
                 return;
 
             //MessageBox.Show($"Selected grade: '{grade}'");
+            //Random r = new Random();
 
             StudentDataGrid.ItemsSource = dx.Grades
                 .Where(g => validGrades.Contains(g.Grade1))
@@ -85,7 +90,8 @@ namespace Assignment3
                     g.Student.Studentname,
                     g.Student.Studentage,
                     Course = g.CoursecodeNavigation.Coursename,
-                    Grade = g.Grade1
+                    Grade = g.Grade1,
+                    //Quacks = (int) (r.NextDouble() * 1000)
                 })
                 .ToList();
         }
